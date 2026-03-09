@@ -26,3 +26,6 @@ string cekStatus(float bmi) {
     }
 }
 
+int main() {
+
+}
