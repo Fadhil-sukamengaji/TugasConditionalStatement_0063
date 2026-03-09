@@ -27,5 +27,17 @@ string cekStatus(float bmi) {
 }
 
 int main() {
+    float berat, tinggi, bmi;
 
+    cout << "--- Selamat Datang Mahasiswa Kelas A 2025 ---" << endl;
+    
+    masukanData(berat, tinggi);
+
+    bmi = hitungBMI(berat, tinggi);
+
+    cout << "--- Hasil ---" << endl;
+    cout << "BMI Anda : " << bmi << endl;
+    cout << "Status   : " << cekStatus(bmi) << endl;
+
+    return 0;
 }
